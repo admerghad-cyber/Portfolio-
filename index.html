@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adnane Merghad | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter', sans-serif;
+}
+
+body{
+  background: linear-gradient(120deg, #0f172a, #020617);
+  color:white;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:60px;
+}
+
+.hero p{
+  color:#94a3b8;
+  margin-top:10px;
+  font-size:18px;
+}
+
+/* BUTTON */
+.btn{
+  margin-top:25px;
+  padding:12px 25px;
+  background:#38bdf8;
+  color:black;
+  border-radius:10px;
+  font-weight:bold;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  background:#0ea5e9;
+}
+
+/* SECTIONS */
+.container{
+  width:80%;
+  margin:auto;
+}
+
+section{
+  margin:80px 0;
+}
+
+h2{
+  color:#38bdf8;
+  margin-bottom:20px;
+}
+
+/* CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  background:rgba(255,255,255,0.08);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  color:#64748b;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Adnane Merghad</h1>
+  <p>Aspiring Software Engineer | Builder | Problem Solver</p>
+  <a class="btn" href="https://github.com/yourusername" target="_blank">View GitHub</a>
+</div>
+
+<div class="container">
+
+<!-- ABOUT -->
+<section>
+<h2>About Me</h2>
+<div class="card">
+I am a student passionate about programming, working with Python and Web Development. My goal is to build impactful projects and grow to a global level in technology.
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<b>Calculator App</b><br>
+A Python project that performs basic calculations.
+</div>
+
+<div class="card">
+<b>Portfolio Website</b><br>
+My first personal website built with HTML and CSS.
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section>
+<h2>Skills</h2>
+<div class="card">
+Python • HTML • CSS • Git • GitHub
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact</h2>
+<div class="card">
+Email: ad.merghad@gmail.com<br>
+GitHub: https://github.com/admerghad-cyber
+</div>
+</section>
+
+</div>
+
+<footer>
+Built with consistency and ambition 🚀
+</footer>
+
+</body>
+</html>
